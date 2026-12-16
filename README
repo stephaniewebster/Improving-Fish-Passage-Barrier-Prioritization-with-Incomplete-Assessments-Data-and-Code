@@ -10,11 +10,11 @@ The code and data provided here support the analyses presented in the manuscript
 
 ## Repository Contents
 
-The main branch contains the R scripts and supporting materials used for the analyses presented in the manuscript. These materials include:
+The main branch contains the R scripts and supporting materials used for the analyses presented in the manuscript. Materials include:
 
 - Data processing and preparation.
 - Statistical analyses and modeling.
-- Analyses evaluating aquatic connectivity and barrier mitigation prioritization.
+- Analyses evaluating aquatic connectivity prediction and three scenarios for incorporating unassessed sites in prioritization.
 - Code used to generate figures and results presented in the manuscript.
 
 ## Software and Packages
@@ -23,7 +23,7 @@ Analyses were conducted using R. Required packages and dependencies are identifi
 
 ## Data Availability
 
-Datasets and supplementary materials associated with the analyses are provided in this repository, subject to applicable data-sharing restrictions.
+Datasets and supplementary materials associated with the analyses are provided in this repository.
 
 ## Citation
 
